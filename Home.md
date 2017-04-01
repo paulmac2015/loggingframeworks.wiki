@@ -5,7 +5,7 @@ This project contains implementations of popular software application logging fr
 ### Platform Support
 Linux, OS X, MacOS, iOS, Windows XP, Windows Vista, Windows Vista, Windows 7, windows 8, Windows 10, 32 Bit and 64 bit, Windows Server 2008 through 2016 64 Bit
 
-### Development Languages
+### Supported Development Languages
 C#, VB.NET, PHP, Python, Ruby, Fortran, PASCAL, Managed C++
 
 ### Usage
